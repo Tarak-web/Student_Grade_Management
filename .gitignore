@@ -7,3 +7,7 @@
 .venv/
 venv/
 .DS_Store
+
+# Local generated reports (do not commit)
+数据库课程设计实验报告.md
+数据库设计报告.md
